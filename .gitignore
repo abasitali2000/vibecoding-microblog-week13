@@ -1,0 +1,7 @@
+node_modules/
+  dist/                                                                                                      
+  *.sqlite3       
+  .env
+  server.log
+  server/final-logs.json                                                                                     
+  server/final-logs.md

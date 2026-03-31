@@ -1,0 +1,121 @@
+{"level":30,"time":"2026-03-31T17:45:27.182Z","pid":false,"event":"server_started","port":3000,"msg":"Server started on port 3000"}
+{"level":30,"time":"2026-03-31T17:45:32.676Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:45:32.689Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:45:38.204Z","pid":false,"event":"http_request","method":"POST","path":"/api/posts","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:45:41.145Z","pid":false,"event":"http_request","method":"POST","path":"/api/posts","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:45:43.116Z","pid":false,"event":"http_request","method":"POST","path":"/api/posts","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:45:44.051Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:45:51.065Z","pid":false,"event":"http_request","method":"POST","path":"/api/login","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:45:55.905Z","pid":false,"event":"http_request","method":"POST","path":"/api/login","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:46:11.106Z","pid":false,"event":"http_request","method":"POST","path":"/api/register","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:46:11.392Z","pid":false,"event":"user_registered","userId":1,"username":"basit","email":"basit@gmail.com","msg":"User registered"}
+{"level":30,"time":"2026-03-31T17:46:14.055Z","pid":false,"event":"http_request","method":"POST","path":"/api/login","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:46:14.334Z","pid":false,"event":"login_success","userId":1,"username":"basit","msg":"Login successful"}
+{"level":30,"time":"2026-03-31T17:46:14.358Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:46:14.362Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:46:23.986Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:46:23.990Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:46:26.602Z","pid":false,"event":"http_request","method":"POST","path":"/api/posts","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:46:26.604Z","pid":false,"event":"auth_success","userId":1,"username":"basit","msg":"JWT auth successful"}
+{"level":30,"time":"2026-03-31T17:46:26.608Z","pid":false,"event":"post_created","postId":1,"authorId":1,"msg":"Post created"}
+{"level":30,"time":"2026-03-31T17:46:26.620Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:46:28.972Z","pid":false,"event":"http_request","method":"GET","path":"/api/posts/1","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:46:28.978Z","pid":false,"event":"http_request","method":"GET","path":"/api/posts/1","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:46:34.803Z","pid":false,"event":"http_request","method":"POST","path":"/api/posts/1/replies","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:46:34.805Z","pid":false,"event":"auth_success","userId":1,"username":"basit","msg":"JWT auth successful"}
+{"level":30,"time":"2026-03-31T17:46:34.809Z","pid":false,"event":"reply_created","replyId":2,"parentId":1,"msg":"Reply created"}
+{"level":30,"time":"2026-03-31T17:46:34.816Z","pid":false,"event":"http_request","method":"GET","path":"/api/posts/1","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:46:37.544Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:46:37.549Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:46:40.126Z","pid":false,"event":"http_request","method":"POST","path":"/api/posts/1/like","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:46:40.128Z","pid":false,"event":"auth_success","userId":1,"username":"basit","msg":"JWT auth successful"}
+{"level":30,"time":"2026-03-31T17:46:42.010Z","pid":false,"event":"http_request","method":"POST","path":"/api/posts/1/like","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:46:42.011Z","pid":false,"event":"auth_success","userId":1,"username":"basit","msg":"JWT auth successful"}
+{"level":30,"time":"2026-03-31T17:46:42.190Z","pid":false,"event":"http_request","method":"POST","path":"/api/posts/1/like","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:46:42.191Z","pid":false,"event":"auth_success","userId":1,"username":"basit","msg":"JWT auth successful"}
+{"level":30,"time":"2026-03-31T17:46:42.373Z","pid":false,"event":"http_request","method":"POST","path":"/api/posts/1/like","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:46:42.374Z","pid":false,"event":"auth_success","userId":1,"username":"basit","msg":"JWT auth successful"}
+{"level":30,"time":"2026-03-31T17:46:51.306Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:46:51.310Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:46:52.969Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:47:10.546Z","pid":false,"event":"http_request","method":"POST","path":"/api/register","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:47:10.824Z","pid":false,"event":"user_registered","userId":2,"username":"zaid","email":"zaid@gmail.com","msg":"User registered"}
+{"level":30,"time":"2026-03-31T17:47:20.555Z","pid":false,"event":"http_request","method":"POST","path":"/api/login","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:47:20.834Z","pid":false,"event":"login_success","userId":2,"username":"zaid","msg":"Login successful"}
+{"level":30,"time":"2026-03-31T17:47:20.873Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:47:20.880Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:47:24.624Z","pid":false,"event":"http_request","method":"POST","path":"/api/posts/1/like","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:47:24.626Z","pid":false,"event":"auth_success","userId":2,"username":"zaid","msg":"JWT auth successful"}
+{"level":30,"time":"2026-03-31T17:47:24.630Z","pid":false,"event":"post_liked","postId":1,"userId":2,"msg":"Post liked"}
+{"level":30,"time":"2026-03-31T17:47:24.638Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:47:25.682Z","pid":false,"event":"http_request","method":"GET","path":"/api/posts/1","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:47:25.689Z","pid":false,"event":"http_request","method":"GET","path":"/api/posts/1","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:47:29.056Z","pid":false,"event":"http_request","method":"POST","path":"/api/posts/1/replies","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:47:29.058Z","pid":false,"event":"auth_success","userId":2,"username":"zaid","msg":"JWT auth successful"}
+{"level":30,"time":"2026-03-31T17:47:29.061Z","pid":false,"event":"reply_created","replyId":3,"parentId":1,"msg":"Reply created"}
+{"level":30,"time":"2026-03-31T17:47:29.074Z","pid":false,"event":"http_request","method":"GET","path":"/api/posts/1","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:47:31.363Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:47:31.368Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:47:34.789Z","pid":false,"event":"http_request","method":"GET","path":"/api/posts/1","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:47:34.797Z","pid":false,"event":"http_request","method":"GET","path":"/api/posts/1","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:47:43.360Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:47:43.364Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:48:11.857Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:48:11.860Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:48:21.421Z","pid":false,"event":"http_request","method":"POST","path":"/api/posts","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:48:21.422Z","pid":false,"event":"auth_success","userId":2,"username":"zaid","msg":"JWT auth successful"}
+{"level":30,"time":"2026-03-31T17:48:21.424Z","pid":false,"event":"post_created","postId":4,"authorId":2,"msg":"Post created"}
+{"level":30,"time":"2026-03-31T17:48:21.433Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:48:23.981Z","pid":false,"event":"http_request","method":"POST","path":"/api/posts/4/like","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:48:23.983Z","pid":false,"event":"auth_success","userId":2,"username":"zaid","msg":"JWT auth successful"}
+{"level":30,"time":"2026-03-31T17:48:25.871Z","pid":false,"event":"http_request","method":"GET","path":"/api/posts/4","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:48:25.879Z","pid":false,"event":"http_request","method":"GET","path":"/api/posts/4","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:48:33.102Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:48:33.107Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:48:36.924Z","pid":false,"event":"http_request","method":"POST","path":"/api/posts/1/unlike","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:48:36.926Z","pid":false,"event":"auth_success","userId":2,"username":"zaid","msg":"JWT auth successful"}
+{"level":30,"time":"2026-03-31T17:48:36.930Z","pid":false,"event":"post_unliked","postId":1,"userId":2,"msg":"Post unliked"}
+{"level":30,"time":"2026-03-31T17:48:36.936Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:48:39.562Z","pid":false,"event":"http_request","method":"GET","path":"/api/posts/1","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:48:39.568Z","pid":false,"event":"http_request","method":"GET","path":"/api/posts/1","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:48:47.333Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:48:47.337Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:49:26.483Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:49:33.604Z","pid":false,"event":"http_request","method":"GET","path":"/api/me","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:49:33.605Z","pid":false,"event":"auth_success","userId":2,"username":"zaid","msg":"JWT auth successful"}
+{"level":30,"time":"2026-03-31T17:49:33.609Z","pid":false,"event":"http_request","method":"GET","path":"/api/me","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:49:33.610Z","pid":false,"event":"auth_success","userId":2,"username":"zaid","msg":"JWT auth successful"}
+{"level":30,"time":"2026-03-31T17:49:41.805Z","pid":false,"event":"http_request","method":"PATCH","path":"/api/me","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:49:41.806Z","pid":false,"event":"auth_success","userId":2,"username":"zaid","msg":"JWT auth successful"}
+{"level":30,"time":"2026-03-31T17:49:41.810Z","pid":false,"event":"profile_updated","userId":2,"msg":"Profile updated"}
+{"level":30,"time":"2026-03-31T17:49:44.918Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:49:44.924Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:49:47.865Z","pid":false,"event":"http_request","method":"GET","path":"/api/users/basit","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:49:47.870Z","pid":false,"event":"http_request","method":"GET","path":"/api/users/basit","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:49:47.874Z","pid":false,"event":"http_request","method":"GET","path":"/api/users/basit/posts","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:49:47.879Z","pid":false,"event":"http_request","method":"GET","path":"/api/users/basit/posts","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:49:58.775Z","pid":false,"event":"http_request","method":"GET","path":"/api/posts/2","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:49:58.780Z","pid":false,"event":"http_request","method":"GET","path":"/api/posts/2","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:50:00.903Z","pid":false,"event":"http_request","method":"GET","path":"/api/me","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:50:00.905Z","pid":false,"event":"auth_success","userId":2,"username":"zaid","msg":"JWT auth successful"}
+{"level":30,"time":"2026-03-31T17:50:00.907Z","pid":false,"event":"http_request","method":"GET","path":"/api/me","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:50:00.908Z","pid":false,"event":"auth_success","userId":2,"username":"zaid","msg":"JWT auth successful"}
+{"level":30,"time":"2026-03-31T17:50:06.569Z","pid":false,"event":"http_request","method":"PATCH","path":"/api/me","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:50:06.570Z","pid":false,"event":"auth_success","userId":2,"username":"zaid","msg":"JWT auth successful"}
+{"level":30,"time":"2026-03-31T17:50:06.573Z","pid":false,"event":"profile_updated","userId":2,"msg":"Profile updated"}
+{"level":30,"time":"2026-03-31T17:50:07.976Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:50:07.981Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:50:10.365Z","pid":false,"event":"http_request","method":"GET","path":"/api/me","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:50:10.366Z","pid":false,"event":"auth_success","userId":2,"username":"zaid","msg":"JWT auth successful"}
+{"level":30,"time":"2026-03-31T17:50:10.369Z","pid":false,"event":"http_request","method":"GET","path":"/api/me","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:50:10.369Z","pid":false,"event":"auth_success","userId":2,"username":"zaid","msg":"JWT auth successful"}
+{"level":30,"time":"2026-03-31T17:50:11.374Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:50:11.380Z","pid":false,"event":"http_request","method":"GET","path":"/api/feed","query":{"limit":"20"},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:50:13.874Z","pid":false,"event":"http_request","method":"GET","path":"/api/users/zaid","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:50:13.878Z","pid":false,"event":"http_request","method":"GET","path":"/api/users/zaid","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:50:13.881Z","pid":false,"event":"http_request","method":"GET","path":"/api/users/zaid/posts","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:50:13.885Z","pid":false,"event":"http_request","method":"GET","path":"/api/users/zaid/posts","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:50:22.458Z","pid":false,"event":"http_request","method":"GET","path":"/api/me","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:50:22.459Z","pid":false,"event":"auth_success","userId":2,"username":"zaid","msg":"JWT auth successful"}
+{"level":30,"time":"2026-03-31T17:50:22.462Z","pid":false,"event":"http_request","method":"GET","path":"/api/me","query":{},"msg":"Incoming request"}
+{"level":30,"time":"2026-03-31T17:50:22.463Z","pid":false,"event":"auth_success","userId":2,"username":"zaid","msg":"JWT auth successful"}
